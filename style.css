@@ -1,0 +1,187 @@
+/* --- GLOBAL & TYPOGRAPHY --- */
+:root {
+    --primary-color: #2a55e5;
+    --secondary-color: #ffc107;
+    --light-gray: #f1f2f6;
+    --text-color: #212121;
+    --text-muted: #878787;
+    --success-color: #2ed573;
+}
+
+body {
+    background-color: var(--light-gray);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.shadow-custom {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* --- NAVBAR --- */
+.navbar-custom {
+    background-color: white;
+    padding: 0.75rem 1rem;
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    font-style: italic;
+    color: var(--primary-color);
+}
+
+.navbar-custom .form-control {
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    background-color: var(--light-gray);
+}
+.navbar-custom .form-control:focus {
+    background-color: white;
+    box-shadow: 0 0 0 2px rgba(42, 85, 229, 0.2);
+    border-color: var(--primary-color);
+}
+
+.navbar-custom .nav-link {
+    color: var(--text-color) !important;
+    font-weight: 500;
+}
+
+.navbar-custom .btn-login {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-weight: bold;
+    border: none;
+    padding: 0.5rem 1.5rem;
+}
+
+#cart-count-badge {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+/* --- PRODUCT CARD --- */
+.product-card {
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card .product-img-container {
+    height: 220px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card .product-img-container img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.product-card .card-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    height: 44px; /* Fixed height for 2 lines */
+    overflow: hidden;
+    color: var(--text-color);
+}
+
+.product-card .rating-badge {
+    background-color: var(--success-color);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+.product-card .price {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.product-card .original-price {
+    text-decoration: line-through;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.product-card .discount {
+    color: var(--success-color);
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.product-card .btn-add-to-cart {
+    background-color: var(--primary-color);
+    border: none;
+    font-weight: 500;
+}
+.product-card .btn-add-to-cart:hover {
+    background-color: #2248c3;
+}
+
+/* --- HORIZONTAL SCROLL --- */
+.horizontal-scroll-container {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none; /* Firefox */
+}
+.horizontal-scroll-container::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+.horizontal-scroll-container .product-wrapper {
+    min-width: 240px;
+    margin-right: 1rem;
+    scroll-snap-align: start;
+}
+
+/* --- PRODUCT DETAILS PAGE --- */
+.product-detail-img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.product-thumbnails img {
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.product-thumbnails img:hover, .product-thumbnails img.active {
+    border-color: var(--primary-color);
+}
+
+/* --- CART PAGE --- */
+.cart-item img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}

@@ -1,0 +1,63 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="index.html">FipKart</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" title="Toggle navigation" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <form class="d-flex flex-grow-1 me-lg-3 mt-2 mt-lg-0">
+        <input class="form-control me-2" type="search" placeholder="Search for Products, Brands, and More" id="search-input">
+      </form>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Become a Seller</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+            More
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Notifications</a></li>
+            <li><a class="dropdown-item" href="#">24x7 Customer Care</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="cart.html">
+            <i class="bi bi-cart-fill"></i> Cart
+            <span id="cart-count-badge" class="badge bg-danger rounded-pill">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Login or Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" title="Close" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Get access to your Orders, Wishlist and Recommendations</p>
+        <form>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Enter Email/Mobile number</label>
+            <input type="email" class="form-control" id="loginEmail">
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Enter Password</label>
+            <input type="password" class="form-control" id="loginPassword">
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Login</button>
+        </form>
+        <div class="text-center my-2">OR</div>
+        <button type="button" class="btn btn-outline-primary w-100">Request OTP</button>
+      </div>
+    </div>
+  </div>
+</div>
